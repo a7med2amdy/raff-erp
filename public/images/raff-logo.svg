@@ -1,0 +1,12 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 64">
+    <defs>
+        <linearGradient id="blue" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0%" stop-color="#38BDF8"></stop>
+            <stop offset="100%" stop-color="#1677FF"></stop>
+        </linearGradient>
+    </defs>
+    <path d="M8 12 H42 Q58 12 58 28 Q58 39 47 43 L61 58 H43 L25 39 H25 V58 H8 Z M25 25 V35 H40 Q45 35 45 30 Q45 25 40 25 Z" fill="url(#blue)"></path>
+    <text x="75" y="42" font-family="Arial,sans-serif" font-size="32" font-weight="700" fill="#FFFFFF">Raff</text>
+    <text x="151" y="42" font-family="Arial,sans-serif" font-size="32" font-weight="700" fill="#38BDF8">ERP</text>
+</svg>

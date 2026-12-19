@@ -1,0 +1,28 @@
+
+/* Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700;800&display=swap');
+
+/* Filament Theme */
+@import '../../../../vendor/filament/filament/resources/css/theme.css';
+
+/* Tailwind Sources */
+@source '../../../../app/Filament/**/*';
+@source '../../../../resources/views/filament/**/*';
+
+/* English Typography */
+html:lang(en) body,
+html:lang(en) button,
+html:lang(en) input,
+html:lang(en) select,
+html:lang(en) textarea {
+    font-family: 'Inter', sans-serif;
+}
+
+/* Arabic Typography */
+html:lang(ar) body,
+html:lang(ar) button,
+html:lang(ar) input,
+html:lang(ar) select,
+html:lang(ar) textarea {
+    font-family: 'Cairo', sans-serif;
+}
